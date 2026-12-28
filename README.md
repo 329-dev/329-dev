@@ -42,6 +42,16 @@ It syncs nicknames when roles change, prioritizes the highest role, and can rest
 [![Invite Herald](https://img.shields.io/badge/Invite-Herald-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/oauth2/authorize?client_id=1554819386194526268&permissions=8&integration_type=0&scope=bot+applications.commands)
 [![Support Server](https://img.shields.io/badge/Support-Server-57F287?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/VNC5fMj3bt)
 
+### Discord Emoji Bot Pack
+**Discord Emoji Bot Pack** is a ready-to-use collection of **624 PNG emojis** for Discord bots and servers.  
+It includes icons for moderation, economy, tickets, giveaways, invites, animals, and more.
+
+- 624 ready-to-use PNG emojis
+- White icons on colored backgrounds
+- 128×128 size, ideal for Discord bots and servers
+
+[![GitHub Repo](https://img.shields.io/badge/GitHub-Discord--emoji--bot--pack-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/329-dev/Discord-emoji-bot-pack)
+
 ## 🧰 Tech Stack
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
