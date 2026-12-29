@@ -46,7 +46,7 @@ It syncs nicknames when roles change, prioritizes the highest role, and can rest
 **Discord Emoji Bot Pack** is a ready-to-use collection of **624 PNG emojis** for Discord bots and servers.  
 It includes icons for moderation, economy, tickets, giveaways, invites, animals, and more.
 
-- 624 ready-to-use PNG emojis
+- 1509 ready-to-use PNG emojis
 - White icons on colored backgrounds
 - 128×128 size, ideal for Discord bots and servers
 
